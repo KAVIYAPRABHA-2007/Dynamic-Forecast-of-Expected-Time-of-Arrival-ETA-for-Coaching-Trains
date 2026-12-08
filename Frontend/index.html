@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Train ETA Forecasting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2>Rail<span>Predict</span></h2>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#search">Train Search</a>
+                <a href="#dashboard">Dashboard</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <p class="tagline">SMART RAILWAY MONITORING SYSTEM</p>
+
+        <h1>Dynamic Train ETA<br>
+            <span>Forecasting System</span>
+        </h1>
+
+        <p>
+            Predict train arrival times, monitor speed
+            and analyze possible delay reasons.
+        </p>
+
+        <a href="#search" class="hero-btn">Track Your Train</a>
+    </section>
+
+    <!-- Train Search -->
+    <section class="search-section" id="search">
+        <h2>Find Your Train</h2>
+        <p>Enter your train number to view its status.</p>
+
+        <div class="search-box">
+            <input type="text" id="trainNumber"
+                   placeholder="Enter Train Number">
+
+            <button onclick="searchTrain()">Search Train</button>
+        </div>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- Dashboard -->
+    <section class="dashboard" id="dashboard">
+
+        <h2>Train Monitoring Dashboard</h2>
+
+        <div class="train-card">
+            <h3 id="trainName">Train Information</h3>
+            <p id="trainRoute">Search a train to see demo details</p>
+
+            <div class="stats">
+
+                <div class="stat-box">
+                    <h4>Current Speed</h4>
+                    <p id="speed">-- km/h</p>
+                </div>
+
+                <div class="stat-box">
+                    <h4>Delay Duration</h4>
+                    <p id="delay">-- min</p>
+                </div>
+
+                <div class="stat-box">
+                    <h4>Scheduled ETA</h4>
+                    <p id="scheduled">--</p>
+                </div>
+
+                <div class="stat-box">
+                    <h4>Predicted ETA</h4>
+                    <p id="predicted">--</p>
+                </div>
+
+            </div>
+
+            <div class="reason">
+                <h4>Possible Delay Reason</h4>
+                <p id="reason">Waiting for train search...</p>
+            </div>
+
+            <p class="demo-note">
+                Demonstration data only – not live railway information.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 RailPredict | Dynamic Train ETA Forecasting</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
